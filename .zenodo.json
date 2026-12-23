@@ -1,0 +1,26 @@
+{
+  "title": "FORM-20857 — Question 40 (q:mindim): Minimal Dimension of Evolution Algebras vs. Minimal Graph Vertex Count",
+  "description": "<p>Complete formal resolution in standalone pure Lean 4 (<code>leanprover/lean4:v4.36.0</code>, <code>Init</code>-only, zero external imports, zero custom axioms) of <strong>Question 40 (<code>q:mindim</code>)</strong> from I. Kaygorodov, C. Martín González, and A. Viruel, <em>\"Evolution algebras: a survey of results and a list of open problems\"</em> (<code>arXiv:2610.22248</code>, October 2026). <strong>Question 40 [Minimal dimension]</strong> (<code>q:mindim</code>): For a finite group G and a field K, let μ_K(G) be the minimal dimension of an evolution K-algebra with automorphism group G. Estimate μ_K(G) and compare it with the minimal number of vertices α(G) of a graph with automorphism group G.</p><p>(1) <strong>Sharp upper bound halving the survey's 2m bound (<code>large_field_digraph_realization</code>):</strong> For every finite group G and every field K with |K| ≥ α_dir(G) + 2 (in particular, every infinite field K and every finite field with |K| ≥ α(G) + 2), <code>μ_K(G) ≤ μ_K^perf(G) ≤ α_dir(G) ≤ α(G).</code> (2) <strong>Universal 2m upper bound over all fields without strong connectivity (<code>all_fields_double_digraph_realization</code>):</strong> For every field K (including 𝔽_2) and every finite group G, <code>μ_K(G) ≤ μ_K^perf(G) ≤ 2 α_dir(G) ≤ 2 α(G).</code> (3) <strong>Exact classification of dimension 1 (<code>dim_one_classification</code>):</strong> μ_K(G) = 1 if and only if G = 1 or (K is finite and G ≅ K^×). (4) <strong>Universal perfect-algebra order bound (<code>perfect_diag_card_bound</code>, <code>perfect_aut_card_bound</code>):</strong> For every field K and every perfect n-dimensional evolution K-algebra A (n ≥ 1), |D_K(A)| ≤ 2^n - 1 and |Aut_K(A)| ≤ (2^n - 1) n!.</p><p>All mathematical results are machine-checked in <code>MinimalDimension.lean</code> (5,920 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), accompanied by an independent Python verification script (<code>verify_all.py</code>) and a detailed technical report (<code>REPORT.md</code>). Source repository: https://github.com/sntntHb/evolution-minimal-dimension-q40-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics",
+    "evolution",
+    "minimal",
+    "dimension"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}

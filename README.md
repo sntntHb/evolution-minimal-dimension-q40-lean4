@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25550970.svg)](https://doi.org/10.5281/zenodo.25550970)
 # FORM-20857 — Question 40 (`q:mindim`): Minimal Dimension of Evolution Algebras vs. Minimal Graph Vertex Count
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
@@ -38,3 +39,7 @@ python verify_all.py
 - `lean-toolchain` — Pins `leanprover/lean4:v4.36.0`.
 - `REPORT.md` — Detailed technical report and theorem-by-theorem mapping.
 - `README.md` — This file.
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25550970`](https://doi.org/10.5281/zenodo.25550970)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25550969`](https://doi.org/10.5281/zenodo.25550969)
