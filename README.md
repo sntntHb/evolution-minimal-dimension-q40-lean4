@@ -2,7 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20857-informational.svg)](https://github.com/Okidoki9903/unsolved-science)
+[![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20857%20PR%20%235037-informational.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5037)
 
 Complete formal resolution in standalone pure Lean 4 (`leanprover/lean4:v4.36.0`, `Init`-only, zero external imports, zero custom axioms) of **Question 40 (`q:mindim`)** from I. Kaygorodov, C. Martín González, and A. Viruel, *"Evolution algebras: a survey of results and a list of open problems"* (`arXiv:2610.22248`, October 2026).
 
